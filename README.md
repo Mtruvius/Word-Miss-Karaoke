@@ -25,7 +25,7 @@
 📸 Tip: drop a screenshot or GIF of the practice screen here, for example:
 <p align="center"><img src="assets/screen.png.png" width="720" alt="Practice screen" /></p>
 -->
-<p align="center"><img src="assets/screen.png.png" width="720" alt="Practice screen" /></p>
+<p align="center"><img src="assets/screen.png" width="720" alt="Practice screen" /></p>
 
 ---
 
