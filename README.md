@@ -205,51 +205,6 @@ From then on the app keeps itself up to date — new versions show up in **Profi
 
 > 🪟 Word Miss Karaoke currently runs on **Windows**. You'll need an internet connection to find and download songs; anything already in your library plays offline.
 
----
-
-## 🛠️ Build from source
-
-**You'll need:**
-
-- 🦀 [Rust](https://www.rust-lang.org/tools/install) (stable)
-- 🟢 [Node.js](https://nodejs.org/) (LTS)
-- 🧱 The [Tauri 2 prerequisites for Windows](https://v2.tauri.app/start/prerequisites/) (Microsoft C++ Build Tools and WebView2)
-- 🎞️ [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [ffmpeg](https://ffmpeg.org/) available on your `PATH`
-
-**Then:**
-
-```bash
-# Clone the repo
-git clone https://github.com/<your-username>/word-miss-karaoke.git
-cd word-miss-karaoke
-
-# Install dependencies
-npm install
-
-# Run in development mode
-npm run tauri dev
-
-# Build a release installer
-npm run tauri build
-```
-
-The finished installer lands in `src-tauri/target/release/bundle/`.
-
----
-
-## 🧰 Tech stack
-
-| Part | Built with |
-| :-- | :-- |
-| 🖥️ Desktop shell | Tauri 2 + Rust |
-| 🎨 Interface | SvelteKit, Svelte 5 and TypeScript |
-| 🎧 Audio | yt-dlp + ffmpeg |
-| 📝 Lyrics | YouTube timestamped captions, LRCLIB |
-| 🔎 Song suggestions | Deezer |
-| 🖼️ Cover art | MusicBrainz + Cover Art Archive |
-| 🌍 Translations | Puter |
-
----
 
 ## ❓ FAQ
 
