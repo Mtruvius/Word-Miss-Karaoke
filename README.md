@@ -5,7 +5,7 @@
 ### Sing along. Catch the missing words. Learn a language one song at a time. 🎶
 
 <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=22&duration=2600&pause=900&color=FF2E97&center=true&vCenter=true&width=560&lines=Pick+a+song+you+love;Watch+the+lyrics+light+up;Fill+in+the+missing+word;Climb+the+leaderboard" alt="Pick a song you love. Watch the lyrics light up. Fill in the missing word. Climb the leaderboard." />
-
+<br/>
 
 <a href="../../releases/latest">
   <img src="https://img.shields.io/badge/⬇%20Download%20for%20Windows-FFD60A?style=for-the-badge&labelColor=FFD60A&color=FFD60A" alt="Download for Windows" height="42" />
