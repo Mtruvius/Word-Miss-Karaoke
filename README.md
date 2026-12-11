@@ -17,7 +17,6 @@
 [🕹️ How to play](#️-how-to-play) ·
 [🎚️ Levels](#️-difficulty-levels) ·
 [📥 Install](#-install) ·
-[🛠️ Build](#️-build-from-source) ·
 [❓ FAQ](#-faq)
 
 </div>
