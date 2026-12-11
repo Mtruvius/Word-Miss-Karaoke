@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/logo.png" alt="Word Miss Karaoke" width="460" />
+<img src="assets/logo.png" alt="Word Miss Karaoke" width="460" />
 
 ### Sing along. Catch the missing words. Learn a language one song at a time. 🎶
 
@@ -34,7 +34,7 @@
 
 <!--
 📸 Tip: drop a screenshot or GIF of the practice screen here, for example:
-<p align="center"><img src="docs/assets/screenshot-practice.png" width="720" alt="Practice screen" /></p>
+<p align="center"><img src="assets/screenshot-practice.png" width="720" alt="Practice screen" /></p>
 -->
 
 ---
@@ -242,7 +242,7 @@ Word Miss Karaoke is a personal language-learning project. Audio, lyrics, artwor
 
 <div align="center">
 
-<img src="docs/assets/icon.png" alt="Word Miss Karaoke icon" width="110" />
+<img src="assets/icon.png" alt="Word Miss Karaoke icon" width="110" />
 
 **Made with 💜, 🎤 and a whole lot of missing words.**
 
